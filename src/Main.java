@@ -8,7 +8,7 @@ public class Main {
     static Scanner sc = new Scanner(System.in);
 
     public static void main(String[] args) {
-
+        System.out.println("CampusCare App Started");
         while(true) {
             System.out.println("\n1.Add Person\n2.Create Ticket\n3.View Tickets\n4.Update Status\n5.Exit");
             int choice = sc.nextInt();
